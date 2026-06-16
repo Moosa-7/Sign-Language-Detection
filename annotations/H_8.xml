@@ -1,0 +1,26 @@
+<annotation>
+	<folder>images</folder>
+	<filename>H_8.jpeg</filename>
+	<path>C:\Users\Hp Pavilion 13\Desktop\dnnlabmid\dataset\images\H_8.jpeg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>H</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>164</xmin>
+			<ymin>600</ymin>
+			<xmax>954</xmax>
+			<ymax>1013</ymax>
+		</bndbox>
+	</object>
+</annotation>

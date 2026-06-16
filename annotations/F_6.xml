@@ -1,0 +1,26 @@
+<annotation>
+	<folder>images</folder>
+	<filename>F_6.jpeg</filename>
+	<path>C:\Users\Hp Pavilion 13\Desktop\dnnlabmid\dataset\images\F_6.jpeg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>F</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>232</xmin>
+			<ymin>420</ymin>
+			<xmax>752</xmax>
+			<ymax>1138</ymax>
+		</bndbox>
+	</object>
+</annotation>

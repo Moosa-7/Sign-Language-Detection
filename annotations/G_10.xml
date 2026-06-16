@@ -1,0 +1,26 @@
+<annotation>
+	<folder>images</folder>
+	<filename>G_10.jpeg</filename>
+	<path>C:\Users\Hp Pavilion 13\Desktop\dnnlabmid\dataset\images\G_10.jpeg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>G</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>149</xmin>
+			<ymin>648</ymin>
+			<xmax>676</xmax>
+			<ymax>964</ymax>
+		</bndbox>
+	</object>
+</annotation>

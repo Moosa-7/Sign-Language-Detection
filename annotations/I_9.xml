@@ -1,0 +1,26 @@
+<annotation>
+	<folder>images</folder>
+	<filename>I_9.jpeg</filename>
+	<path>C:\Users\Hp Pavilion 13\Desktop\dnnlabmid\dataset\images\I_9.jpeg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>I</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>356</xmin>
+			<ymin>548</ymin>
+			<xmax>560</xmax>
+			<ymax>877</ymax>
+		</bndbox>
+	</object>
+</annotation>

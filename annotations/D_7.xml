@@ -1,0 +1,26 @@
+<annotation>
+	<folder>images</folder>
+	<filename>D_7.jpeg</filename>
+	<path>C:\Users\Hp Pavilion 13\Desktop\dnnlabmid\dataset\images\D_7.jpeg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>D</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>330</xmin>
+			<ymin>635</ymin>
+			<xmax>654</xmax>
+			<ymax>1212</ymax>
+		</bndbox>
+	</object>
+</annotation>

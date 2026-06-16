@@ -1,0 +1,26 @@
+<annotation>
+	<folder>images</folder>
+	<filename>E_1.jpeg</filename>
+	<path>C:\Users\Hp Pavilion 13\Desktop\dnnlabmid\dataset\images\E_1.jpeg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>3024</width>
+		<height>4032</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>E</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>660</xmin>
+			<ymin>1469</ymin>
+			<xmax>2352</xmax>
+			<ymax>3677</ymax>
+		</bndbox>
+	</object>
+</annotation>
